@@ -116,6 +116,13 @@ btv.plugins({
     end
   },
   {
+    "bemtvi/bemtvi-md-table",
+    desc = "Format markdown tables",
+    config = function()
+      require("bemtvi-md-table").setup()
+    end
+  },
+  {
     "bemtvi/bemtvi-snippets",
     desc = "Snippet collection loader and engine",
     config = function()

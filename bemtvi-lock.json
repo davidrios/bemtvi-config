@@ -35,6 +35,10 @@
     "branch": "main",
     "commit": "79344e16c7c94410e4c4393803d28e4b99216300"
   },
+  "bemtvi-md-table": {
+    "branch": "main",
+    "commit": "cdd0599c053ea925c2589bdd8e63b96fef3a2f1e"
+  },
   "bemtvi-snippets": {
     "branch": "main",
     "commit": "b7f4fef2828668459f424d10c5d2a928232aa39e"
