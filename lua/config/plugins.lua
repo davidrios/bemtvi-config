@@ -129,5 +129,13 @@ btv.plugins({
       require("bemtvi-snippets").setup()
     end,
     deps = { "rafamadriz/friendly-snippets" },
-  }
+  },
+  {
+    "bemtvi/bemtvi-git",
+    desc = "Git tools",
+    cmd = { "GitChanges" },
+    config = function()
+      require("bemtvi-git").setup()
+    end,
+  },
 })

@@ -5,7 +5,7 @@
   },
   "bemtvi-diff": {
     "branch": "main",
-    "commit": "b9e4863c82ced16f07e8b2ea24efdcb33895b629"
+    "commit": "22b5f2017a24d2071ee9991188ddcdb994486b9b"
   },
   "bemtvi-editorconfig": {
     "branch": "main",
@@ -14,6 +14,10 @@
   "bemtvi-efmls-configs": {
     "branch": "main",
     "commit": "92ce40b197805958d7cf859415b2cd3a322e7c8f"
+  },
+  "bemtvi-git": {
+    "branch": "main",
+    "commit": "70013374f06e4913fd62fc2939dda8359ab342f1"
   },
   "bemtvi-help": {
     "branch": "main",
@@ -37,7 +41,7 @@
   },
   "bemtvi-md-table": {
     "branch": "main",
-    "commit": "cdd0599c053ea925c2589bdd8e63b96fef3a2f1e"
+    "commit": "83398b4a6f0794416dc9dab9efd338f6884ccc85"
   },
   "bemtvi-snippets": {
     "branch": "main",
