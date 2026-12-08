@@ -12,6 +12,9 @@ vim.opt.autopairs = true
 vim.opt.numberwidth = 6
 vim.opt.fixendofline = false
 vim.opt.wrap = false
+vim.opt.showbreak = "↪ "
+vim.opt.linebreak = true
+vim.opt.displaymotion = true
 
 --   utf-縄県（おき8  unix   lu 
 -- ├  .lua😀rc.json

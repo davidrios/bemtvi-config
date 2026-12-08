@@ -1,28 +1,4 @@
--- local ok, err = pcall(function()
---   vim.cmd("colorscheme catppuccin-mocha")
--- end)
--- if not ok then
---   local msg
---   if tostring(err):match("module 'catppuccin' not found") then
---     msg = ("colorscheme 'catppuccin' is a git submodule and isn't checked out.\n"
---       .. "    git -C %s submodule update --init --recursive"):format(btv.stdpath("config"))
---   else
---     msg = "colorscheme 'catppuccin' failed to load: " .. tostring(err)
---   end
---   btv.on("VimEnter", btv.async(function()
---     local dir = btv.utils.joinpath(btv.stdpath("config"), "pack/defaults/start/catppuccin")
---     local empty = btv.await(btv.fs.exists(dir)) and #btv.await(btv.fs.readdir(dir)) == 0
---     btv.notify("config: " .. (empty and msg or "…"), btv.log.levels.ERROR)
---   end))
--- end
-
 btv.plugins({
-  {
-    "bemtvi/bemtvi-help",
-    desc = "Help tags finder and visualizer",
-    cmd = { "help" },
-    keys = { "<leader>fh" },
-  },
   {
     "bemtvi/bemtvi-editorconfig",
     desc = "Load .editorconfig settings",
@@ -84,14 +60,6 @@ btv.plugins({
     end
   },
   {
-    "bemtvi/bemtvi-diff",
-    desc = "Diff & merge-conflict visualizer",
-    cmd = { "DiffGit", "DiffConflict" },
-    config = function()
-      require("bemtvi-diff").setup()
-    end
-  },
-  {
     "bemtvi/bemtvi-workspaces",
     desc = "Tools to make working with project dirs easier",
     config = function()
@@ -133,9 +101,8 @@ btv.plugins({
   {
     "bemtvi/bemtvi-git",
     desc = "Git tools",
-    cmd = { "GitChanges" },
     config = function()
-      require("bemtvi-git").setup()
+      require("bemtvi-git").setup({ keymaps = true })
     end,
   },
 })
